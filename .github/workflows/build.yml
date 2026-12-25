@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: unzip -o NiceAI.zip
+      - run: if [ -f google-services.json ]; then cp google-services.json app/; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
