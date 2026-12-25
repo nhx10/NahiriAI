@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: if [ -f NiceAI.zip ]; then unzip -o NiceAI.zip; fi
       - run: if [ -f google-services.json ]; then cp google-services.json app/; fi
-      - run: sed -i 's/litertlm-android:0.17.1/litertlm-android:0.19.1/; s/jvmToolchain(17)/jvmToolchain(21)/' app/build.gradle.kts
+      - run: sed -i 's/litertlm-android:0.17.1/litertlm-android:0.19.1/; s/jvmToolchain(17)/jvmToolchain(21)/; s/VERSION_17/VERSION_21/g' app/build.gradle.kts
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
