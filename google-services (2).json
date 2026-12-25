@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "174499596859",
+    "project_id": "nice-ai-86c5b",
+    "storage_bucket": "nice-ai-86c5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174499596859:android:ba6faacb9f723b4f266a1e",
+        "android_client_info": {
+          "package_name": "com.example.offlineai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxo2iD3PcsHWuRWBZnvpKU3bJGIHAp5jU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
